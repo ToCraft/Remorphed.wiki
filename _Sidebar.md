@@ -1,19 +1,17 @@
-# General
+## General
 
-[Home](https://github.com/ToCraft/Remorphed/wiki/Home)
-
-[Getting Started](https://github.com/ToCraft/Remorphed/wiki/Getting-Started)
-
----
+* [Home]
+* [Getting Started]
 
 ## Admin / Operators
-
-[Commands](https://github.com/ToCraft/Remorphed/wiki/Commands)
-
-[Configuration](https://github.com/ToCraft/Remorphed/wiki/Configuration)
-
----
+* [Commands]
+* [Configuration]
 
 ## Other
+* [Woodwalkers Wiki]
 
-[Woodwalkers Wiki](https://github.com/ToCraft/woodwalkers-mod/wiki)
+[Home]: Home
+[Getting Started]: Getting-Started
+[Commands]: Commands
+[Configuration]: Configuration
+[Woodwalkers Wiki]: https://github.com/ToCraft/woodwalkers-mod/wiki
