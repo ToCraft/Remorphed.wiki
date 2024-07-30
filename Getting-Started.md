@@ -1,4 +1,5 @@
-0. this unordered seed list will be replaced by toc as unordered list
+# Getting Started
+1. this unordered seed list will be replaced by toc as unordered list
 {:toc}
 
 Search for a mob in the wilderness and kill it. After killing it, you're able to select it in the Menu (open it by pressing `^`).
