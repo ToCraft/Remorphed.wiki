@@ -1,3 +1,6 @@
+0. this unordered seed list will be replaced by toc as unordered list
+{:toc}
+
 # ReMorphed
 
 ReMorphed is a morph-like mod based on Identity which aims to bring the well-known kill-to-unlock method to new minecraft versions.
