@@ -1,6 +1,6 @@
 # ReMorphed
 
-ReMorphed is a morph-like mod based on Identity which aims to bring the well-known kill-to-unlock method to new minecraft versions.
+_ReMorphed_ is a morph-like mod based on [Identity](https://www.curseforge.com/minecraft/mc-mods/identity) which aims to bring the well-known kill-to-unlock method to new minecraft versions.
 
 <strong>This features a menu (what walkers doesn't), new unlock-mechanics and the possibility of more than two shape!</strong>
 
