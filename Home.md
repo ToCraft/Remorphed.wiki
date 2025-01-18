@@ -6,6 +6,8 @@ _ReMorphed_ is a morph-like mod based on [Identity](https://www.curseforge.com/m
 
 ---
 
+![Menu](assets/menu.png)
+
 ### Kill mobs to transform into them!
 
 This mod allows you to unlock mobs as shapes by killing them.
