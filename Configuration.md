@@ -1,4 +1,4 @@
-This explains the config-file, saved as `config/remorphed.json`.
+This explains the config-file, saved as `config/remorphed.json5`.
 
 ***
 
@@ -23,6 +23,20 @@ This explains the config-file, saved as `config/remorphed.json`.
 **Default:** 2
 
 *works only if [SkinShifter](https://github.com/ToCraft/SkinShifter/) is installed. How many times a player needs to be killed for the killer to morph into it.*
+
+***
+
+### killValue
+
+**Default:** 5
+
+*After unlocking a shape, the player can loose it for morphing into it will remove one kill per (by default) 5 times morphing. Set to 0 to disable.*
+
+***
+
+### playerKillValue
+
+**Default:** 2
 
 ***
 
@@ -53,6 +67,12 @@ This explains the config-file, saved as `config/remorphed.json`.
 ### killToUnlockByType
 
 *This map modifies the [killToUnlock](#killToUnlock) value for specific entity types.*
+
+***
+
+### killValueByType
+
+*This map modifies the [killValue](#killValue) value for specific entity types.*
 
 ---
 
